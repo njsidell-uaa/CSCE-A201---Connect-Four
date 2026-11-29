@@ -1,5 +1,7 @@
-// ai.cpp
+// CSCE A201 Group Project
+// ConnectFour
 // string groupName
+
 // Computer opponent for Connect Four.
 // Strategy: 1) win if possible, 2) block the human's win, 3) prefer center columns.
 
