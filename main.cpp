@@ -1,6 +1,6 @@
 // CSCE A201 Group Project
 // string groupName
-// ConnectFour 
+// 
 
 #include <iostream>
 
@@ -34,22 +34,32 @@ int main()
         switch (choice)
         {
         case 1:
-            // Start Connect Four game
-            cout << "Starting game..." << endl;
+            // Start Connect Four Game
+            cout << "\nStarting Connect Four Game..." << endl;
+            cout << "Game board loading..." << endl;
             break;
 
         case 2:
-            // Display game instructions
-            cout << "Displaying game instructions..." << endl;
+            // Display Game Instructions
+            cout << "\n===== HOW TO PLAY =====" << endl;
+            cout << "Welcome to Connect Four!" << endl;
+            cout << "Players take turns dropping pieces into a column." << endl;
+            cout << "The objective is to connect four of your pieces" << endl;
+            cout << "in a row before your opponet." << endl;
+            cout << "Winning connections can be horizontal," << endl;
+            cout << "vertical, or diagonal." << endl;
+            cout << "Think carefully and block your opponent's moves!" << endl;
+            cout << "Good luck and have fun!" << endl;
             break;
 
         case 3:
-            // Display scoreboard
-            cout << "Displaying scoreboard..." << endl;
+            // Displaying Scoreboard
+            cout << "\n===== SCOREBOARD =====" << endl;
+            cout << "Scorebaord functionality is currently being developed." << endl;
             break;
 
         case 4:
-            cout << "Thanks for playing Connect Four!" << endl;
+            cout << "\nThanks for playing Connect Four!" << endl;
             break;
 
         default:
