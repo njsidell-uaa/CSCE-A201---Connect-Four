@@ -16,6 +16,7 @@ void printBoard(const char board[ROWS][COLS]);
 
 int dropPiece(char board[ROWS][COLS], int col, char piece);
 bool isColumnFull(const char board[ROWS][COLS], int col);
+bool isValidMove(const char board[ROWS][COLS], int col);
 
 bool checkWin(const char board[ROWS][COLS], char piece);
 bool isBoardFull(const char board[ROWS][COLS]);
