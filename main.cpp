@@ -3,12 +3,16 @@
 // 
 
 #include <iostream>
+#include "game.h"
 
 using namespace std;
 
 int main()
 {
     int choice = 0;
+    int wins = 0;
+    int losses = 0;
+    int draws = 0;
 
     do
     {
@@ -34,18 +38,26 @@ int main()
         switch (choice)
         {
         case 1:
-            // Start Connect Four Game
+            {
             cout << "\nStarting Connect Four Game..." << endl;
-            cout << "Game board loading..." << endl;
-            break;
 
+            int result = playGame();
+
+            if (result == HUMAN_WIN)
+                wins++;
+            else if (result == COMPUTER_WIN)
+                losses++;
+            else
+                draws++;
+            break;
+            }
         case 2:
             // Display Game Instructions
             cout << "\n===== HOW TO PLAY =====" << endl;
             cout << "Welcome to Connect Four!" << endl;
             cout << "Players take turns dropping pieces into a column." << endl;
             cout << "The objective is to connect four of your pieces" << endl;
-            cout << "in a row before your opponet." << endl;
+            cout << "in a row before your opponent." << endl;
             cout << "Winning connections can be horizontal," << endl;
             cout << "vertical, or diagonal." << endl;
             cout << "Think carefully and block your opponent's moves!" << endl;
@@ -55,7 +67,7 @@ int main()
         case 3:
             // Displaying Scoreboard
             cout << "\n===== SCOREBOARD =====" << endl;
-            cout << "Scorebaord functionality is currently being developed." << endl;
+            cout << "Scoreboard functionality is currently being developed." << endl;
             break;
 
         case 4:
@@ -69,4 +81,16 @@ int main()
     } while (choice != 4);
 
     return 0;
+}
+
+void displayScoreboard(int wins, int losses, int draws)
+{
+    int total = wins + losses + draws;
+
+    cout << "\n===== SCOREBOARD =====" << endl;
+    cout << "Games played: " << total << endl;
+    cout << "You won:      " << wins << endl;
+    cout << "Computer won: " << losses << endl;
+    cout << "Draws:        " << draws << endl;
+    cout << "======================\n" << endl;
 }
