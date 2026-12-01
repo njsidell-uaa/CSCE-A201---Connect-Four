@@ -14,9 +14,9 @@ int computerMove(char board[ROWS][COLS], char aiPiece, char humanPiece)
     {
         if (isValidMove(board, c))
         {
-            int r = dropPiece(board, c, aiPiece);
-            bool wins = checkWin(board, aiPiece);
-            board[r][c] = ' ';
+            int r = dropPiece(board, c, aiPiece);   // try the move
+            bool wins = checkWin(board, aiPiece);   // did it win?
+            board[r][c] = EMPTY;                    // undo the test move
             if (wins)
                 return c;
         }
@@ -29,7 +29,7 @@ int computerMove(char board[ROWS][COLS], char aiPiece, char humanPiece)
         {
             int r = dropPiece(board, c, humanPiece);
             bool wins = checkWin(board, humanPiece);
-            board[r][c] = ' ';
+            board[r][c] = EMPTY;
             if (wins)
                 return c;
         }
