@@ -7,6 +7,8 @@
 
 using namespace std;
 
+void displayScoreboard(int wins, int losses, int draws);
+
 int main()
 {
     int choice = 0;
@@ -62,12 +64,13 @@ int main()
             cout << "vertical, or diagonal." << endl;
             cout << "Think carefully and block your opponent's moves!" << endl;
             cout << "Good luck and have fun!" << endl;
+            cout << "\n";
+            cout << "To place a piece, type a column number (1-7) and press Enter." << endl << endl;
             break;
 
         case 3:
             // Displaying Scoreboard
-            cout << "\n===== SCOREBOARD =====" << endl;
-            cout << "Scoreboard functionality is currently being developed." << endl;
+            displayScoreboard(wins, losses, draws);
             break;
 
         case 4:
