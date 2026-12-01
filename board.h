@@ -7,11 +7,17 @@
 const int ROWS = 6;
 const int COLS = 7;
 
-void initBoard(char board[ROWS][COLS]);              // fill with empty spaces
-void printBoard(const char board[ROWS][COLS]);       // draw the ASCII board
-bool isValidMove(const char board[ROWS][COLS], int col);  // column in range and not full?
-int  dropPiece(char board[ROWS][COLS], int col, char piece); // returns row it landed in
-bool checkWin(const char board[ROWS][COLS], char piece);     // four in a row?
-bool isBoardFull(const char board[ROWS][COLS]);      // draw check
+const char EMPTY = '.';
+const char HUMAN = 'X';
+const char COMP = 'O';
+
+void initBoard(char board[ROWS][COLS]);
+void printBoard(const char board[ROWS][COLS]);
+
+int dropPiece(char board[ROWS][COLS], int col, char piece);
+bool isColumnFull(const char board[ROWS][COLS], int col);
+
+bool checkWin(const char board[ROWS][COLS], char piece);
+bool isBoardFull(const char board[ROWS][COLS]);
 
 #endif
